@@ -5,25 +5,72 @@
     <loc>https://hanbokgoong.co.kr/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://hanbokgoong.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hanbokgoong.co.kr/en/"/>
-    <changefreq>monthly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanbokgoong.co.kr/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://hanbokgoong.co.kr/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hanbokgoong.co.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanbokgoong.co.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanbokgoong.co.kr/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hanbokgoong.co.kr/fashion-show.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hanbokgoong.co.kr/fashion-show.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hanbokgoong.co.kr/en/fashion-show.html"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanbokgoong.co.kr/fashion-show.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hanbokgoong.co.kr/en/fashion-show.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hanbokgoong.co.kr/fashion-show.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanbokgoong.co.kr/en/fashion-show.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanbokgoong.co.kr/fashion-show.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hanbokgoong.co.kr/model-contest.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hanbokgoong.co.kr/model-contest.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hanbokgoong.co.kr/en/model-contest.html"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanbokgoong.co.kr/model-contest.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hanbokgoong.co.kr/en/model-contest.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hanbokgoong.co.kr/model-contest.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanbokgoong.co.kr/en/model-contest.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanbokgoong.co.kr/model-contest.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hanbokgoong.co.kr/honju.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hanbokgoong.co.kr/honju.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hanbokgoong.co.kr/en/honju.html"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanbokgoong.co.kr/honju.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
-  <url><loc>https://hanbokgoong.co.kr/en/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://hanbokgoong.co.kr/en/fashion-show.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanbokgoong.co.kr/en/model-contest.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanbokgoong.co.kr/en/honju.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://hanbokgoong.co.kr/en/honju.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hanbokgoong.co.kr/honju.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanbokgoong.co.kr/en/honju.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanbokgoong.co.kr/honju.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
